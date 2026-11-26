@@ -144,7 +144,7 @@ export default function ShopScreen() {
                   color: Colors.textMuted,
                 }}
               >
-                Catálogo completo da Cliffhanger — livros, e-books, audiobooks, produtos e
+                Catálogo completo da Litterae — livros, e-books, audiolivros, produtos e
                 colecionáveis.
               </Text>
             </View>

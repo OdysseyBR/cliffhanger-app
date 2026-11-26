@@ -1,9 +1,9 @@
 /**
- * Tema oficial Cliffhanger — paleta monocromática P&B (mesma identidade
- * da loja web): preto total #000000 + branco total #FFFFFF, com cinzas
- * neutros só para superfícies, divisores e texto secundário. O modo
- * escuro "Preto e Branco" é o padrão; o claro "Branco e Preto" inverte
- * as áreas escuras → claras.
+ * Tema oficial Litterae — paleta da marca (mesma identidade da loja web):
+ * laranja #e67817 (primário/destaque), off-white #f7f4f3 (texto) e
+ * quase-preto #02000e (superfícies), com cinzas neutros só para
+ * superfícies, divisores e texto secundário. O modo escuro "Escuro" é o
+ * padrão; o claro "Claro" inverte as áreas escuras → claras.
  *
  * O app nasce escuro; sem "auto". A escolha fica em `cliffhanger:appearance`
  * (AsyncStorage, veja lib/useTheme.tsx). As cores vivas ficam no objeto
@@ -19,13 +19,13 @@ export type ThemeMode = "dark" | "light";
 /** Paleta-base (escuro) — mesma identidade do site. */
 export const Palette = {
   /** fundo principal */
-  bg: "#000000",
-  /** cor primária (branco total no modo escuro) */
-  primary: "#FFFFFF",
-  /** texto/foreground claro */
-  fg: "#FFFFFF",
-  /** destaque (mesmo polo do texto — realces são inversões chapadas) */
-  accent: "#FFFFFF",
+  bg: "#02000E",
+  /** cor primária (laranja da marca) */
+  primary: "#E67817",
+  /** texto/foreground claro (off-white) */
+  fg: "#F7F4F3",
+  /** destaque (mesmo polo da marca) */
+  accent: "#E67817",
 } as const;
 
 /** Conjunto completo de cores — as mesmas chaves nos dois modos. */
@@ -58,37 +58,37 @@ export type ThemeColors = {
   warning: string;
 };
 
-/** Modo escuro oficial — "Preto e Branco" (espelha o tema `theme-default` do site). */
+/** Modo escuro oficial — "Escuro" (espelha o tema `theme-default` do site). */
 const DARK: ThemeColors = {
-  background: "#000000",
-  surface: "#141414",
-  surfaceAlt: "#0d0d0d",
-  border: "#FFFFFF24", // rgba(255, 255, 255, .14)
-  line: "#FFFFFF1A",
-  text: "#FFFFFF",
-  textMuted: "#A3A3A3",
-  textFaint: "#FFFFFF66",
-  primary: "#FFFFFF",
-  onPrimary: "#000000",
-  accent: "#FFFFFF",
-  onAccent: "#000000",
+  background: "#02000E",
+  surface: "#14121F",
+  surfaceAlt: "#0B0913",
+  border: "#F7F4F324", // rgba(247, 244, 243, .14)
+  line: "#F7F4F31A",
+  text: "#F7F4F3",
+  textMuted: "#A3A0A8",
+  textFaint: "#F7F4F366",
+  primary: "#E67817",
+  onPrimary: "#02000E",
+  accent: "#E67817",
+  onAccent: "#02000E",
   warning: "#E5484D",
 };
 
-/** Modo claro oficial — "Branco e Preto" (espelha o tema `theme-claro` do site). */
+/** Modo claro oficial — "Claro" (espelha o tema `theme-claro` do site). */
 const LIGHT: ThemeColors = {
-  background: "#FFFFFF",
+  background: "#F7F4F3",
   surface: "#FFFFFF",
-  surfaceAlt: "#F2F2F2",
-  border: "#00000029", // rgba(0, 0, 0, .16)
-  line: "#0000001A",
-  text: "#000000",
-  textMuted: "#525252",
-  textFaint: "#00000099",
-  primary: "#000000",
-  onPrimary: "#FFFFFF",
-  accent: "#000000",
-  onAccent: "#FFFFFF",
+  surfaceAlt: "#ECE8E7",
+  border: "#02000E29", // rgba(2, 0, 14, .16)
+  line: "#02000E1A",
+  text: "#02000E",
+  textMuted: "#56525E",
+  textFaint: "#02000E99",
+  primary: "#E67817",
+  onPrimary: "#02000E",
+  accent: "#E67817",
+  onAccent: "#02000E",
   warning: "#E5484D",
 };
 

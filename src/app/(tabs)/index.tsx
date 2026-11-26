@@ -68,7 +68,7 @@ function InviteCard() {
               marginTop: 2,
             }}
           >
-            Entre com sua conta Cliffhanger para ver biblioteca, progresso e wishlist — a mesma
+            Entre com sua conta Litterae para ver biblioteca, progresso e wishlist — a mesma
             da loja.
           </Text>
         </View>
@@ -245,7 +245,7 @@ function LibraryRail({
       <EmptyState
         compact
         icon="book-outline"
-        title="Nada por aqui ainda — adquira um e-book ou audiobook na loja."
+        title="Nada por aqui ainda — adquira um e-book ou audiolivro na loja."
         actionLabel="Ver a loja"
         onAction={() => router.push("/shop")}
       />

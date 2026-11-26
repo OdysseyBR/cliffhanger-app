@@ -44,10 +44,10 @@ async function ensureChannel(): Promise<void> {
   if (Platform.OS !== "android") return;
   try {
     await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
-      name: "Cliffhanger Store",
+      name: "Litterae",
       importance: Notifications.AndroidImportance.MAX,
       vibrationPattern: [0, 250, 250, 250],
-      lightColor: "#FFFFFF",
+      lightColor: "#E67817",
     });
   } catch {
     /* canal padrão do sistema segue valendo */
@@ -124,7 +124,7 @@ export async function sendTestNotification(): Promise<PushActionResult> {
   try {
     await Notifications.scheduleNotificationAsync({
       content: {
-        title: "Cliffhanger Store",
+        title: "Litterae",
         body: "Notificação de teste — se você está vendo isso, está tudo certo.",
         data: { route: "/notifications" },
         sound: true,

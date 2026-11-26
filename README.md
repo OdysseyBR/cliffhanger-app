@@ -1,6 +1,6 @@
-# Cliffhanger Store — App mobile
+# Litterae — App mobile
 
-Aplicativo oficial da Cliffhanger Store (Documento Mestre §10 / Fase 5),
+Aplicativo oficial da Litterae (Documento Mestre §10 / Fase 5),
 construído com **Expo SDK 57 + React Native + TypeScript** — experiência
 própria, não uma versão WebView do site.
 

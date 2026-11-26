@@ -18,7 +18,7 @@ const THROTTLE_MS = 5 * 60_000;
 
 /** Rótulo do dispositivo: o app identifica pelo sistema operacional. */
 export function deviceLabel(): string {
-  return `Aplicativo Cliffhanger (${Platform.OS})`;
+  return `Aplicativo Litterae (${Platform.OS})`;
 }
 
 /** Id estável desta instalação (gerado uma vez e persistido). */

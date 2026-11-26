@@ -3,8 +3,8 @@
  * card e a página de produto fiquem idênticos em qualquer superfície.
  *
  * Os tons da identidade (primário/destaque) são resolvidos a cada chamada
- * a partir de `Colors`, então acompanham a troca Preto e Branco ↔ Branco e
- * Preto (realces são inversões chapadas). Só os tons de status são fixos:
+ * a partir de `Colors`, então acompanham a troca Escuro ↔ Claro
+ * (realces são inversões chapadas). Só os tons de status são fixos:
  * vermelho #E5484D (limitado/esgotando/oferta) e verde #30A46C (novo).
  */
 import { Colors } from "@/constants/theme";

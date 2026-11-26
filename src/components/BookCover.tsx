@@ -1,5 +1,5 @@
 /**
- * Capa geométrica Cliffhanger em SVG — port do BookCover.tsx da loja web
+ * Capa geométrica Litterae em SVG — port do BookCover.tsx da loja web
  * (identidade de “recortes”, paleta oficial). Fundo chapado (regra P4
  * “sem gradientes”), sem id de gradiente.
  */

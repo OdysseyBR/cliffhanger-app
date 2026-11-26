@@ -152,7 +152,7 @@ export default function SecurityScreen() {
         <EmptyState
           icon="shield-checkmark-outline"
           title="Entre para ativar."
-          message="Senha, e-mail, sessões e exclusão da conta ficam na sua conta Cliffhanger."
+          message="Senha, e-mail, sessões e exclusão da conta ficam na sua conta Litterae."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />
@@ -279,7 +279,7 @@ export default function SecurityScreen() {
           <View style={[styles.card, { borderColor: `${DANGER}66` }]}>
             <Text style={styles.hint}>
               Remove perfil, endereços, biblioteca vinculada, wishlist e a assinatura
-              Cliffhanger+ (benefícios temporários e Drops encerram junto; itens permanentes já
+              Litterae+ (benefícios temporários e Drops encerram junto; itens permanentes já
               resgatados saem da biblioteca). Os pedidos já feitos são mantidos sem dono para
               fins fiscais e de histórico.
             </Text>

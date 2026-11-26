@@ -1,5 +1,5 @@
 /**
- * Cliente da API pública da Cliffhanger Store (mesmo backend do site).
+ * Cliente da API pública da Litterae (mesmo backend do site).
  * Endpoints: /api/products (catálogo), /api/library (sessão/progresso) e o
  * checkout — /api/shipping, /api/coupons/validate, /api/orders,
  * /api/orders/mine, /api/account/addresses e pagamento (§7.4):
@@ -162,7 +162,7 @@ export async function saveProgress(
 // Checkout (Lote 2 Etapa 2 — §7.2–§7.6)
 // ---------------------------------------------------------------------------
 
-/** Frete por CEP (POST /api/shipping) — Bearer opcional (Cliffhanger+). */
+/** Frete por CEP (POST /api/shipping) — Bearer opcional (Litterae+). */
 export function quoteShipping(
   token: string | null,
   payload: { cep: string; itemCount: number; subtotal: number },

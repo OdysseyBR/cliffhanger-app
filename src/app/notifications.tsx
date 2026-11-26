@@ -52,7 +52,7 @@ const STATUS_COPY: Record<PushPermission, { title: string; message: string }> = 
   unsupported: {
     title: "Notificações no aplicativo",
     message:
-      "No navegador elas ficam de fora — abra o app Cliffhanger (Android/iOS) e ative por lá.",
+      "No navegador elas ficam de fora — abra o app Litterae (Android/iOS) e ative por lá.",
   },
 };
 
@@ -173,7 +173,7 @@ export default function NotificationsScreen() {
         <EmptyState
           icon="notifications-outline"
           title="Entre para ativar."
-          message="Os avisos de pedidos, lançamentos e promoções ficam na sua conta Cliffhanger."
+          message="Os avisos de pedidos, lançamentos e promoções ficam na sua conta Litterae."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />

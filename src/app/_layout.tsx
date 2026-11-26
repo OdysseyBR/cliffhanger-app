@@ -1,7 +1,7 @@
 /**
  * Layout raiz — fontes da identidade (Bebas Neue + Barlow), provedores de
  * sessão/carrinho/tema e pilha de rotas (abas + produto + carrinho + leitor +
- * player de audiobook + configurações). O gate só liberar a UI quando as
+ * player de audiolivro + configurações). O gate só liberar a UI quando as
  * fontes e a preferência de aparência estiverem prontas (sem piscar tema).
  */
 import { Barlow_400Regular, Barlow_500Medium, Barlow_600SemiBold, Barlow_700Bold } from "@expo-google-fonts/barlow";

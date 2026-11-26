@@ -76,7 +76,7 @@ export default function OrdersScreen() {
         <EmptyState
           icon="receipt-outline"
           title="Entre para acompanhar."
-          message="Seus pedidos ficam na sua conta Cliffhanger — a mesma da loja."
+          message="Seus pedidos ficam na sua conta Litterae — a mesma da loja."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />
@@ -247,8 +247,8 @@ export default function OrdersScreen() {
 }
 
 function StatusChip({ status }: { status: OrderStatus }) {
-  // Tom do chip (vivo — recriado por render): amarelo = espera, roxo = em
-  // andamento, amarelo sólido = envio/entrega.
+  // Tom do chip (vivo — recriado por render): laranja contorno = espera,
+  // laranja sólido = avanço do pedido, vermelho = cancelado.
   const STATUS_TONE: Record<OrderStatus, { fg: string; bg: string; border: string }> = {
     aguardando_pagamento: { fg: Colors.accent, bg: "transparent", border: Colors.accent },
     pagamento_aprovado: { fg: Colors.text, bg: Colors.primary, border: Colors.primary },

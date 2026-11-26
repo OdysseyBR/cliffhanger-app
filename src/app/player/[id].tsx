@@ -1,5 +1,5 @@
 /**
- * Player de audiobook (Doc Mestre §8 / §10) — expo-audio (nativo + web),
+ * Player de audiolivro (Doc Mestre §8 / §10) — expo-audio (nativo + web),
  * posição salva na conta via PUT /api/library/progress/{productId} com o
  * mesmo contrato do site: kind "audiobook", position em segundos e percent.
  */
@@ -299,8 +299,8 @@ export default function PlayerScreen() {
       <View style={{ flex: 1, backgroundColor: Colors.background }}>
         <EmptyState
           icon="headset-outline"
-          title="Entre para ouvir seus audiobooks."
-          message="Seus e-books e audiobooks ficam na sua Cliffhanger Account — a mesma do site."
+          title="Entre para ouvir seus audiolivros."
+          message="Seus e-books e audiolivros ficam na sua Conta Litterae — a mesma do site."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />

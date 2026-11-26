@@ -60,7 +60,7 @@ export default function AccountScreen() {
             color: Colors.textMuted,
           }}
         >
-          Sua conta única — a mesma da loja Cliffhanger Store.
+          Sua conta única — a mesma da loja Litterae.
         </Text>
 
         <View style={{ paddingHorizontal: ScreenPadding, gap: 16 }}>
@@ -97,7 +97,7 @@ export default function AccountScreen() {
                 numberOfLines={1}
                 style={{ fontFamily: Fonts.bodySemi, fontSize: 16, color: Colors.text }}
               >
-                {user.displayName || "Conta Cliffhanger"}
+                {user.displayName || "Conta Litterae"}
               </Text>
               <Text
                 numberOfLines={1}
@@ -161,7 +161,7 @@ export default function AccountScreen() {
             <NavCard
               icon="library-outline"
               title="Minha biblioteca"
-              subtitle="E-books e audiobooks com progresso."
+              subtitle="E-books e audiolivros com progresso."
               onPress={() => router.push("/library")}
             />
             <NavCard
@@ -223,7 +223,7 @@ export default function AccountScreen() {
   return (
     <Screen hideHeader contentStyle={{ paddingTop: 24 }}>
       <View style={{ alignSelf: "center", marginBottom: 14 }}>
-        <Wordmark height={40} accessibilityLabel="Cliffhanger Store" />
+        <Wordmark height={40} accessibilityLabel="Litterae" />
       </View>
       <Text
         style={{
@@ -247,7 +247,7 @@ export default function AccountScreen() {
           color: Colors.textMuted,
         }}
       >
-        Entre ou crie sua conta — é a mesma da loja Cliffhanger Store.
+        Entre ou crie sua conta — é a mesma da loja Litterae.
       </Text>
 
       <View style={{ paddingHorizontal: ScreenPadding, gap: 14 }}>
@@ -404,7 +404,7 @@ function SectionBlock({ title, children }: { title: string; children: React.Reac
   );
 }
 
-/** Cartão de atalho (navegação) — ícone amarelo, título, apoio e chevron. */
+/** Cartão de atalho (navegação) — ícone laranja, título, apoio e chevron. */
 function NavCard({
   icon,
   title,

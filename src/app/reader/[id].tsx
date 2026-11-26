@@ -218,7 +218,7 @@ export default function ReaderScreen() {
         <EmptyState
           icon="book-outline"
           title="Entre para ler seus e-books."
-          message="Seus e-books e audiobooks ficam na sua Cliffhanger Account — a mesma do site."
+          message="Seus e-books e audiolivros ficam na sua Conta Litterae — a mesma do site."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />

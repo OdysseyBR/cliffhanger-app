@@ -519,7 +519,7 @@ export default function ProductScreen() {
             <TrustLine icon="card-outline" text="Pagamento por PIX, cartão de crédito ou débito" />
             <TrustLine
               icon="shield-checkmark-outline"
-              text="Compra segura · suporte pela Cliffhanger Store"
+              text="Compra segura · suporte pela Litterae"
             />
           </View>
 

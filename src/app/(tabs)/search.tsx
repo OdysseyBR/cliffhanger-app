@@ -75,7 +75,7 @@ export default function SearchScreen() {
             color: Colors.textMuted,
           }}
         >
-          Obras, produtos, e-books, audiobooks, autores e universos.
+          Obras, produtos, e-books, audiolivros, autores e universos.
         </Text>
       </View>
 

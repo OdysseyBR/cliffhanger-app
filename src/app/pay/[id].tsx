@@ -133,7 +133,7 @@ export default function PayScreen() {
         <EmptyState
           icon="card-outline"
           title="Entre para pagar."
-          message="O pagamento fica na sua conta Cliffhanger — a mesma da loja."
+          message="O pagamento fica na sua conta Litterae — a mesma da loja."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />

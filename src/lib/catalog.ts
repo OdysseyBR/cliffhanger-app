@@ -73,7 +73,7 @@ export function searchProducts(
 export const CATEGORY_LABELS: Record<ProductCategory, string> = {
   livros: "Livros",
   ebooks: "E-books",
-  audiobooks: "Audiobooks",
+  audiobooks: "Audiolivros",
   produtos: "Produtos",
   colecionaveis: "Colecionáveis",
 };
@@ -84,7 +84,7 @@ export const TYPE_LABELS: Record<ProductType, string> = {
   hq: "HQ",
   artbook: "Artbook",
   ebook: "E-book",
-  audiobook: "Audiobook",
+  audiobook: "Audiolivro",
   camisa: "Camiseta",
   caneca: "Caneca",
   poster: "Pôster",

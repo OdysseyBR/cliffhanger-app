@@ -48,8 +48,8 @@ export default function SettingsScreen() {
                 }}
               >
                 {mode === "dark"
-                  ? "Modo escuro (padrão) — a identidade Cliffhanger em fundo preto."
-                  : "Modo claro — a mesma identidade em fundo areia claro."}
+                  ? "Modo escuro (padrão) — laranja e off-white sobre o quase-preto da marca."
+                  : "Modo claro — laranja e quase-preto sobre o off-white da marca."}
               </Text>
             </View>
           </View>

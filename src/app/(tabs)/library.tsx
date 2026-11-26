@@ -97,8 +97,8 @@ function LibraryRow({
               textTransform: "uppercase",
             }}
           >
-            {item.type === "audiobook" ? "Audiobook" : "E-book"}
-            {item.source === "plus" ? " · Cliffhanger+" : ""}
+            {item.type === "audiobook" ? "Audiolivro" : "E-book"}
+            {item.source === "plus" ? " · Litterae+" : ""}
           </Text>
         </View>
 
@@ -199,7 +199,7 @@ export default function LibraryScreen() {
         <EmptyState
           icon="library-outline"
           title="Entre para ver sua biblioteca"
-          message="E-books e audiobooks adquiridos ficam disponíveis na sua conta única Cliffhanger."
+          message="E-books e audiolivros adquiridos ficam disponíveis na sua conta única Litterae."
           actionLabel="Entrar"
           onAction={() => router.push("/account")}
         />
@@ -232,7 +232,7 @@ export default function LibraryScreen() {
         <EmptyState
           icon="book-outline"
           title="Sua biblioteca está vazia."
-          message="Adquira e-books ou audiobooks na loja e eles aparecem aqui — com progresso sincronizado entre app e site."
+          message="Adquira e-books ou audiolivros na loja e eles aparecem aqui — com progresso sincronizado entre app e site."
           actionLabel="Ver a loja"
           onAction={() => router.push("/shop")}
         />
@@ -276,7 +276,7 @@ export default function LibraryScreen() {
         ) : null}
 
         {audios.length > 0 ? (
-          <Section title="Audiobooks">
+          <Section title="Audiolivros">
             {audios.map((item) => (
               <LibraryRow key={item.id} item={item} progress={progress} products={products} />
             ))}

@@ -1,5 +1,5 @@
 /**
- * Barra de abas redesenhada (identidade): indicador ativo em amarelo,
+ * Barra de abas redesenhada (identidade): indicador ativo em laranja,
  * ícones/labels monocromáticos e respeito à safe area. Recebe os props do
  * bottom-tabs do Expo Router (expo-router/js-tabs).
  */

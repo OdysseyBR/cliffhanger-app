@@ -1,6 +1,6 @@
 /**
- * Botão da identidade (primário = vermelho da marca; secundário = contorno
- * no vermelho). No modo claro/escuro os tokens vêm do motor de tema.
+ * Botão da identidade (primário = laranja da marca; secundário = contorno
+ * no laranja). No modo claro/escuro os tokens vêm do motor de tema.
  */
 import {
   ActivityIndicator,

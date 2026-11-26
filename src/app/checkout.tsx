@@ -636,7 +636,7 @@ function CheckoutFlow() {
                       ))}
                       {quote.plusFree ? (
                         <Text style={HINT}>
-                          Cliffhanger+ ativo — frete grátis aplicado neste pedido.
+                          Litterae+ ativo — frete grátis aplicado neste pedido.
                         </Text>
                       ) : subtotal < quote.freeShippingFrom ? (
                         <Text style={HINT}>

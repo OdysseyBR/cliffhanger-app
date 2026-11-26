@@ -1,7 +1,7 @@
 /**
  * Arte do produto — espelha ProductArt.tsx da loja web (§7/§23):
  * 1. imagem enviada no criador de itens (Cloudinary) quando existir;
- * 2. sem imagem, capa geométrica da obra (livros/ebooks/audiobooks);
+ * 2. sem imagem, capa geométrica da obra (livros/ebooks/audiolivros);
  * 3. no fallback, só o bloco gráfico da marca — geometria pura, sem nome
  *    de livro, sem rótulo de categoria e sem monograma.
  */
@@ -12,12 +12,12 @@ import Svg, { Circle, Path, Rect } from "react-native-svg";
 import { BookCover } from "@/components/BookCover";
 import type { Product } from "@/lib/types";
 
-/** Fallbacks monocromáticos — quatro tons da paleta P&B (tema da marca). */
+/** Fallbacks da marca — quatro tons da paleta Litterae (laranja/preto/off-white). */
 const BRAND_COLORS = [
-  { bg: "#000000", fg: "#FFFFFF", accent: "#A3A3A3" },
-  { bg: "#FFFFFF", fg: "#000000", accent: "#525252" },
-  { bg: "#141414", fg: "#FFFFFF", accent: "#FFFFFF" },
-  { bg: "#F2F2F2", fg: "#000000", accent: "#000000" },
+  { bg: "#02000E", fg: "#F7F4F3", accent: "#E67817" },
+  { bg: "#E67817", fg: "#02000E", accent: "#F7F4F3" },
+  { bg: "#F7F4F3", fg: "#02000E", accent: "#E67817" },
+  { bg: "#14121F", fg: "#E67817", accent: "#F7F4F3" },
 ];
 
 /** Semente estável por produto (mesma fórmula do site). */

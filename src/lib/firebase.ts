@@ -1,5 +1,5 @@
 /**
- * Inicialização do Firebase (mesmo projeto da Cliffhanger Store — conta única).
+ * Inicialização do Firebase (mesmo projeto da Litterae — conta única).
  * A configuração é pública por definição (web config do Firebase), lida de
  * variáveis EXPO_PUBLIC_* no .env (gitignorado; .env.example documenta as chaves).
  */

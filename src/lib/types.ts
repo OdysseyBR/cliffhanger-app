@@ -1,5 +1,5 @@
 /**
- * Subconjunto do modelo de dados da Cliffhanger Store usado pelo app
+ * Subconjunto do modelo de dados da Litterae usado pelo app
  * (espelha src/lib/types.ts da loja — a API pública /api/products entrega
  * exatamente estes formatos).
  */
@@ -115,7 +115,7 @@ export interface Product {
   createdAt: string;
 }
 
-/** Item da biblioteca digital (e-book/audiobook possuído). */
+/** Item da biblioteca digital (e-book/audiolivro possuído). */
 export interface LibraryItem {
   id: string;
   productId: string;

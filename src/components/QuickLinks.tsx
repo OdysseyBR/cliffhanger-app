@@ -24,7 +24,7 @@ const TILES: { label: string; icon: IoniconName; onPress: () => void }[] = [
     onPress: () => router.push({ pathname: "/shop", params: { filter: "ebooks" } }),
   },
   {
-    label: "Audiobooks",
+    label: "Audiolivros",
     icon: "headset-outline",
     onPress: () => router.push({ pathname: "/shop", params: { filter: "audiobooks" } }),
   },

@@ -374,7 +374,7 @@ export function ProductReviews({ productId }: ProductReviewsProps) {
         {sent ? (
           <Text style={{ fontFamily: Fonts.body, fontSize: 13, lineHeight: 19, color: Colors.textMuted }}>
             Sua avaliação foi enviada e está aguardando moderação. Obrigado por participar da
-            Cliffhanger Store.
+            Litterae.
           </Text>
         ) : !user ? (
           <View style={{ gap: 12 }}>
@@ -475,10 +475,10 @@ export function ProductReviews({ productId }: ProductReviewsProps) {
                         borderRadius: 10,
                         alignItems: "center",
                         justifyContent: "center",
-                        backgroundColor: "#000000E6",
+                        backgroundColor: "#02000EE6",
                       }}
                     >
-                      <Ionicons name="close" size={12} color="#FFFFFF" />
+                      <Ionicons name="close" size={12} color="#F7F4F3" />
                     </Pressable>
                   </View>
                 ))}
