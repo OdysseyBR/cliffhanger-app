@@ -61,9 +61,10 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#02000e",
-          "image": "./assets/images/logo-wordmark.png",
-          "imageWidth": 280
+          "backgroundColor": "#000006",
+          "image": "./assets/images/splash-logo.png",
+          "imageWidth": 240,
+          "resizeMode": "contain"
         }
       ],
       "expo-audio",
